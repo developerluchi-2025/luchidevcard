@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luka | Front-end Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="noise-overlay"></div>
+
+  <header>
+    <nav class="glass-nav">
+      <h1 class="logo">luchi<span>.dev</span></h1>
+      <ul class="nav-links">
+        <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher">
+          <img src="https://flagcdn.com/w20/ge.png" alt="ქართული" data-lang="ka" class="active">
+          <img src="https://flagcdn.com/w20/us.png" alt="English" data-lang="en">
+          <img src="https://flagcdn.com/w20/ru.png" alt="Русский" data-lang="ru">
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge" data-i18n="hero_badge">✦ Available for work</div>
+        <h2 class="hero-title">
+          <span data-i18n="hero_greeting">გამარჯობა, მე ვარ</span><br>
+          <span class="neon-name">luchi</span> <span class="wave">👋</span>
+        </h2>
+        <div class="typewriter-wrap">
+          <span class="typewriter-prefix">&gt; </span><span id="typewriter"></span><span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-desc" data-i18n="hero_text">Front-end დეველოპერი და UI/UX დიზაინერი. მიყვარს თანამედროვე, დინამიკური ინტერფეისების შექმნა 💡</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary" data-i18n="hero_btn">ჩემი პროექტები</a>
+          <a href="#contact" class="btn-ghost" data-i18n="hero_btn2">კონტაქტი</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="glow-ring"></div>
+        <img src="me.jpg" alt="Luka" class="profile-img">
+        <div class="status-dot"><span></span>Online</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-tag">// 01</span>
+      <h2 data-i18n="skills_title">ენები და ტექნოლოგიები</h2>
+    </div>
+
+    <!-- Icon grid stays -->
+    <div class="skills-grid">
+      <div class="skill-card glass-card" style="--delay:0.0s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+        <p>HTML5</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.05s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+        <p>CSS3</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.1s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.15s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+        <p>React</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.2s">
+        <img src="python.png" alt="Python">
+        <p>Python</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.25s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+        <p>Node.js</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.3s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+        <p>Git</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.35s">
+        <img src="github.png" alt="GitHub">
+        <p>GitHub</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.4s">
+        <img src="vsc.png" alt="VS Code">
+        <p>VS Code</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.45s">
+        <img src="figma.png" alt="Figma">
+        <p>Figma</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.5s">
+        <img src="fotosh.png" alt="Photoshop">
+        <p>Photoshop</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.55s">
+        <img src="xd.png" alt="Adobe XD">
+        <p>Adobe XD</p>
+      </div>
+      <div class="skill-card glass-card" style="--delay:0.6s">
+        <img src="canva.png" alt="Canva">
+        <p>Canva</p>
+      </div>
+    </div>
+
+    <!-- Progress bars -->
+    <div class="skills-bars glass-card">
+      <div class="skill-bar" data-level="95">
+        <div class="skill-bar-header"><span>HTML5 / CSS3</span><span class="skill-pct">95%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:95%"></div></div>
+      </div>
+      <div class="skill-bar" data-level="88">
+        <div class="skill-bar-header"><span>JavaScript</span><span class="skill-pct">88%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:88%"></div></div>
+      </div>
+      <div class="skill-bar" data-level="80">
+        <div class="skill-bar-header"><span>React</span><span class="skill-pct">80%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:80%"></div></div>
+      </div>
+      <div class="skill-bar" data-level="72">
+        <div class="skill-bar-header"><span>Node.js</span><span class="skill-pct">72%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:72%"></div></div>
+      </div>
+      <div class="skill-bar" data-level="70">
+        <div class="skill-bar-header"><span>Python</span><span class="skill-pct">70%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:70%"></div></div>
+      </div>
+      <div class="skill-bar" data-level="90">
+        <div class="skill-bar-header"><span>Figma / UI Design</span><span class="skill-pct">90%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:90%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-tag">// 02</span>
+      <h2 data-i18n="projects_title">Projects</h2>
+    </div>
+    <div class="project-grid">
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Globe / Portfolio -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p1_title">Portfolio Website</h3>
+        <p data-i18n="p1_text">სრულად რეზპონსიული ვებსაიტი. HTML, CSS, JS. Dark/light რეჟიმი. UI/UX დიზაინი.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Checklist / Task Manager -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 11l3 3L22 4"/>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p2_title">Task Manager App</h3>
+        <p data-i18n="p2_text">ამოცანების მენეჯმენტი, შენახვა და რედაქტირება. LocalStorage.</p>
+        <div class="project-tags"><span>Vanilla JS</span><span>LocalStorage</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Sun / Weather -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p3_title">Weather Dashboard</h3>
+        <p data-i18n="p3_text">ამინდის პროგნოზი OpenWeather API-დან. ქალაქის ძებნა და ავტო ლოკაცია.</p>
+        <div class="project-tags"><span>API</span><span>JS</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Pen tool / Logo Design -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+            <path d="M2 2l7.586 7.586"/>
+            <circle cx="11" cy="11" r="2"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p4_title">Logo Design Collection</h3>
+        <p data-i18n="p4_text">ბრენდული ლოგოების გალერეა. მინიმალისტური, 3D, მოდერნი სტილი.</p>
+        <div class="project-tags"><span>Figma</span><span>Illustrator</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Layout / Design System -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="21" x2="9" y2="9"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p5_title">UI/UX Design System</h3>
+        <p data-i18n="p5_text">დიზაინის სისტემის პროტოტიპი Figma-ში. კომპონენტები, ფერები, ტიპოგრაფია.</p>
+        <div class="project-tags"><span>Figma</span><span>UI/UX</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Server / Full-Stack -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="8" rx="2"/>
+            <rect x="2" y="14" width="20" height="8" rx="2"/>
+            <line x1="6" y1="6" x2="6.01" y2="6"/>
+            <line x1="6" y1="18" x2="6.01" y2="18"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p6_title">Full-Stack Platform</h3>
+        <p data-i18n="p6_text">Node.js + Express.js + MongoDB. ავტორიზაცია, CRUD, კომენტარები.</p>
+        <div class="project-tags"><span>Node.js</span><span>MongoDB</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Shopping bag / E-Commerce -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p7_title">E-Commerce Storefront</h3>
+        <p data-i18n="p7_text">პროდუქციის კატალოგი, კალათა და შეკვეთის სისტემა. Checkout UI.</p>
+        <div class="project-tags"><span>React</span><span>API</span></div>
+      </div>
+      <div class="project-card glass-card">
+        <div class="project-icon">
+          <!-- Zap / Landing Page -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3 data-i18n="p8_title">Landing Page</h3>
+        <p data-i18n="p8_text">მოდერნული ლენდინგი ანიმაციებით და CTA ელემენტებით. SEO ოპტიმიზაცია.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>SEO</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">// 03</span>
+      <h2 data-i18n="contact_title">დამიკავშირდი</h2>
+    </div>
+    <div class="contact-wrapper">
+      <form action="https://formspree.io/f/movyaoqg" method="POST" id="contact-form" class="glass-card contact-form">
+        <input type="text" name="name" placeholder="შენი სახელი" required data-i18n-placeholder="form_name">
+        <input type="email" name="email" placeholder="ელ. ფოსტა" required data-i18n-placeholder="form_email">
+        <textarea name="message" placeholder="შეტყობინება..." required data-i18n-placeholder="form_msg"></textarea>
+        <button type="submit" class="btn-primary" data-i18n="form_send">გაგზავნა</button>
+      </form>
+      <div id="form-success" class="glass-card success-msg hidden">
+        <div class="success-icon">🚀</div>
+        <h3 data-i18n="success_title">შეტყობინება გაიგზავნა!</h3>
+        <p data-i18n="success_text">გმადლობ! მალე გიპასუხებ 💬</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <span class="neon-text">luchi.dev</span> 🚀</p>
+  </footer>
+
+  <!-- Floating Contact -->
+  <button id="floating-contact-btn" aria-label="Contact">
+    <!-- Neon chat bubble icon -->
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      <circle cx="9" cy="10" r="0.8" fill="currentColor" stroke="none"/>
+      <circle cx="12" cy="10" r="0.8" fill="currentColor" stroke="none"/>
+      <circle cx="15" cy="10" r="0.8" fill="currentColor" stroke="none"/>
+    </svg>
+  </button>
+  <div id="floating-contact-card" class="glass-card">
+    <p>
+      <!-- Phone icon -->
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.37 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.29 6.29l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <a href="tel:+995555289253">+995 555 289 253</a>
+    </p>
+    <p>
+      <!-- Mail icon -->
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <polyline points="2,4 12,13 22,4"/>
+      </svg>
+      <a href="mailto:lukaagogidzee@gmail.com">luchidev@gmail.com</a>
+    </p>
+    <p>
+      <!-- Telegram paper plane icon -->
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="2" y1="12" x2="22" y2="12" opacity="0"/>
+        <path d="M5 12l4.5 4.5L19 7"/>
+        <path d="M22 2L11 13"/>
+        <path d="M22 2L15 22l-4-9-9-4 20-7z"/>
+      </svg>
+      <a href="https://t.me/luchi_dev" target="_blank">Telegram</a>
+    </p>
+    <p>
+      <!-- Facebook F icon -->
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+      </svg>
+      <a href="https://facebook.com/gogidzelukaa" target="_blank">Facebook</a>
+    </p>
+    <p>
+      <!-- GitHub icon -->
+      <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      <a href="https://github.com/lukaagogidzee-dev" target="_blank">GitHub</a>
+    </p>
+  </div>
+
+  <!-- Cursor glow -->
+  <div id="cursor-glow"></div>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
